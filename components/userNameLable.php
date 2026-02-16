@@ -1,0 +1,1 @@
+<div class="m-1">User <?php echo $_SESSION["user.email"] ?>, role <?php echo $_SESSION["user.role"] ?></div>
