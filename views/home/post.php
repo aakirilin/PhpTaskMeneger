@@ -16,6 +16,6 @@ $qerry = "insert into events (dt, header, content, user_id) values ('" . $date .
 
 Db::insert($qerry);
 
-Route::redirect("/home?yaer=". $year ."&mounth=". $month ."&day=". $day);
+Route::redirect("/home?yaer=". $year ."&month=". $month ."&day=". $day);
 
 ?>

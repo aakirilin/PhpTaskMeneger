@@ -4,6 +4,7 @@
 class AuthMiddleware extends Middleware{
     function __construct(){
         $this->rotes = array(
+            "/deleteevent",
             "/admin/logout",
             "/admin/users/{userid}/books/{bookid}", 
             "/home", 

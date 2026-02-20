@@ -29,7 +29,8 @@ $route->get = array(
 
 $route->post = array(
     "/admin/login",
-    "/home"
+    "/home",
+    "/deleteevent"
 );
 
 
