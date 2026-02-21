@@ -7,7 +7,6 @@ class AuthMiddleware extends Middleware{
             "/deleteeventcomment",
             "/deleteevent",
             "/logout",
-            "/users/{userid}/books/{bookid}", 
             "/home", 
             "/events", 
             "/event/{id}");

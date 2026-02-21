@@ -21,7 +21,6 @@ $route->redirect = array(
 
 $route->get = array(
     "/logout",
-    "/users/{userid}/books/{bookid}", 
     "/login", 
     "/home", 
     "/events", 
