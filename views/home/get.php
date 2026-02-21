@@ -153,7 +153,7 @@
         $reqest->condiotions = " user_id =" . $_SESSION["user.id"] . " and dt='" . $date . "'";
         $events = $model->select($reqest);
 
-        print "<div class='card mt-3'>";
+        print "<div class='card mt-3 mb-3'>";
         print "<div class='card-header d-flex'><h3> Events of $day-$month-$year year </h3></div>";
         foreach($events as $event){
             print "<div class='card m-3'>";

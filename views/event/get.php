@@ -16,7 +16,7 @@
     $return_url = "/event/$event_id";
 ?>
 
-<div class="card">
+<div class="card mb-3">
   <div class="card-header d-flex flex-row justify-content-between">
     <?php print "<div>$event->header</div>" . "<div>" . date("d-m-Y", strtotime($event->dt)) . "</div>"; ?>
   </div>
