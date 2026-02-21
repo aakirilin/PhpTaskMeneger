@@ -15,7 +15,7 @@ if(count($users) == 1){
 }
 else{
     $_SESSION["login.error"] = "пользователь не найден!";
-    Route::redirect("/admin/login");
+    Route::redirect("/login");
 }
 
 ?>

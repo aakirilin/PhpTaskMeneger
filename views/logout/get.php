@@ -3,5 +3,5 @@
 $_SESSION["user.email"] = null;
 $_SESSION["user.role"] = null;
 
-Route::redirect("/admin/login") 
+Route::redirect("/login") 
 ?>

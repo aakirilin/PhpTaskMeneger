@@ -14,7 +14,7 @@ class AuthMiddleware extends Middleware{
 
     function next($state){
         if($_SESSION["user.email"] === null){
-            Route::redirect("/admin/login");
+            Route::redirect("/login");
         }
     }
 }

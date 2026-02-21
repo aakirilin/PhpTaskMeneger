@@ -22,7 +22,7 @@
                         echo Route::render_php("../components/authLinks.php", $state);
                     }
                 ?>
-                <?php if($_SESSION["user.email"]){ echo '<a class="nav-link p-1" href="/admin/logout">Logout</a>'; }
+                <?php if($_SESSION["user.email"]){ echo '<a class="nav-link p-1" href="/logout">Logout</a>'; }
                 else { echo '<a class="nav-link p-1" href="/admin/login">Login</a>'; } 
                 ?>
             </nav>
