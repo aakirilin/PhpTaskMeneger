@@ -38,7 +38,7 @@
                         $month = $month % 12;
                     }
 
-                    $day = ($_GET['day'] ? $_GET['day'] : 1);
+                    $day = ($_GET['day'] ? $_GET['day'] : date("d"));
 
                     $count_days = cal_days_in_month(CAL_GREGORIAN, $month, $year);
                     
@@ -158,7 +158,7 @@
         foreach($events as $event){
             print "<div class='card m-3'>";
             print "<div class='card-body'>";
-            print "<p>$event->header</p>";
+            print "<a href='/event/" . $event->id . "'>$event->header</a>";
             print "<p>$event->content</p>";
             print "<form method='POST' action='/deleteevent'>
             <input hidden name='id' value='". $event->id ."' />

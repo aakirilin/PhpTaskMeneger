@@ -4,12 +4,13 @@
 class AuthMiddleware extends Middleware{
     function __construct(){
         $this->rotes = array(
+            "/deleteeventcomment",
             "/deleteevent",
-            "/admin/logout",
-            "/admin/users/{userid}/books/{bookid}", 
+            "/logout",
+            "/users/{userid}/books/{bookid}", 
             "/home", 
-            "/users", 
-            "/user/{id}");
+            "/events", 
+            "/event/{id}");
     }
 
     function next($state){

@@ -30,6 +30,10 @@ class Model{
             $qerry = $qerry . " where " . $reqest->condiotions;
         }
 
+        if($reqest->order){
+            $qerry = $qerry . " order by " . $reqest->order;
+        }
+
         $data = Db::select($qerry);
         $result = array();
 

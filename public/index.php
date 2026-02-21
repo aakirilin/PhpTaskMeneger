@@ -9,6 +9,7 @@ include_once "../model.php";
 include_once "../middlewares/auth.php";
 include_once "../models/userModel.php";
 include_once "../models/eventModel.php";
+include_once "../models/eventCommentModel.php";
 
 session_start();
 
@@ -19,18 +20,20 @@ $route->redirect = array(
 );
 
 $route->get = array(
-    "/admin/logout",
-    "/admin/users/{userid}/books/{bookid}", 
-    "/admin/login", 
+    "/logout",
+    "/users/{userid}/books/{bookid}", 
+    "/login", 
     "/home", 
-    "/users", 
-    "/user/{id}"
+    "/events", 
+    "/event/{id}"
 );
 
 $route->post = array(
-    "/admin/login",
+    "/login",
     "/home",
-    "/deleteevent"
+    "/deleteevent",
+    "/event/{id}",
+    "/deleteeventcomment"
 );
 
 
