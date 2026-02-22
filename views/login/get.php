@@ -13,6 +13,11 @@
                 <lable class="form-label" for="password">password</lable>
                 <input class="form-control" type="password" id="password"  name="password"/>
             </div>
+            <div class="col-auto">
+                <lable class="form-label" for="captcha">captcha</lable>
+                <input class="form-control" type="text" id="captcha"  name="captcha"/>
+            </div>
+            <?php echo create_img(); ?>
             <button class="btn btn-primary mt-3" type="submit">Login</button>
         </form>
 

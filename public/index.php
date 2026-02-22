@@ -10,6 +10,7 @@ include_once "../middlewares/auth.php";
 include_once "../models/userModel.php";
 include_once "../models/eventModel.php";
 include_once "../models/eventCommentModel.php";
+include_once "../captcha.php";
 
 session_start();
 
@@ -24,7 +25,8 @@ $route->get = array(
     "/login", 
     "/home", 
     "/events", 
-    "/event/{id}"
+    "/event/{id}",
+    "/getcaptcha"
 );
 
 $route->post = array(

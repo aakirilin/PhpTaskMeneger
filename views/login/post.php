@@ -1,5 +1,14 @@
 <?php 
 
+
+$input_captcha = $_POST["captcha"];
+$captcha = $_SESSION["captcha"];
+
+if($input_captcha != $captcha){
+    $_SESSION["login.error"] = "ошибка в капче";
+    Route::redirect("/login");
+}
+
 $userModel = new UserModel();
 
 $reqest = new SqlReqest();

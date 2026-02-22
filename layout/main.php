@@ -23,7 +23,7 @@
                     }
                 ?>
                 <?php if($_SESSION["user.email"]){ echo '<a class="nav-link p-1" href="/logout">Logout</a>'; }
-                else { echo '<a class="nav-link p-1" href="/admin/login">Login</a>'; } 
+                else { echo '<a class="nav-link p-1" href="/login">Login</a>'; } 
                 ?>
             </nav>
         </header>
