@@ -652,3 +652,9 @@
 [Sun Feb 22 13:05:52.190097 2026] [php:warn] [pid 1344:tid 1344] [client ::1:38506] PHP Warning:  Undefined array key "/login" in /var/www/Sites/TaskMeneger/route.php on line 59, referer: http://localhost:8000/login
 [Sun Feb 22 13:05:52.263301 2026] [php:warn] [pid 1344:tid 1344] [client ::1:38506] PHP Warning:  Undefined array key "/login" in /var/www/Sites/TaskMeneger/route.php on line 59, referer: http://localhost:8000/login
 [Sun Feb 22 13:05:52.340654 2026] [php:warn] [pid 1344:tid 1344] [client ::1:38506] PHP Warning:  Undefined array key "/login" in /var/www/Sites/TaskMeneger/route.php on line 59, referer: http://localhost:8000/login
+[Sun Feb 22 18:23:13.200413 2026] [php:warn] [pid 1279:tid 1279] [client ::1:60168] PHP Warning:  Undefined array key "/favicon.ico" in /var/www/Sites/TaskMeneger/route.php on line 59
+[Sun Feb 22 18:23:13.201093 2026] [php:warn] [pid 1279:tid 1279] [client ::1:60168] PHP Warning:  Undefined array key 1 in /var/www/Sites/TaskMeneger/url.php on line 26
+[Mon Feb 23 09:03:33.131277 2026] [php:warn] [pid 1290:tid 1290] [client ::1:33588] PHP Warning:  Undefined array key "/favicon.ico" in /var/www/Sites/TaskMeneger/route.php on line 59
+[Mon Feb 23 09:03:33.131554 2026] [php:warn] [pid 1290:tid 1290] [client ::1:33588] PHP Warning:  Undefined array key 1 in /var/www/Sites/TaskMeneger/url.php on line 26
+[Mon Feb 23 10:28:00.628025 2026] [php:warn] [pid 1291:tid 1291] [client ::1:38414] PHP Warning:  Undefined array key "/favicon.ico" in /var/www/Sites/TaskMeneger/route.php on line 59
+[Mon Feb 23 10:28:00.628218 2026] [php:warn] [pid 1291:tid 1291] [client ::1:38414] PHP Warning:  Undefined array key 1 in /var/www/Sites/TaskMeneger/url.php on line 26
